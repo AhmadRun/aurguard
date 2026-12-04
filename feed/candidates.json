@@ -1,3 +1,14 @@
 {
-  "candidates": []
+  "candidates": [
+    {
+      "name": "lig-bin",
+      "version": "1.4.6-1",
+      "maintainer": "czyt",
+      "url": "https://aur.archlinux.org/packages/lig-bin",
+      "found": "2026-12-04",
+      "reasons": [
+        "[SHELL-RC-WRITE] lig-bin.install:8: ==> ~/.bashrc or ~/.config/fish/config.fish, so open a new terminal afterwards."
+      ]
+    }
+  ]
 }

@@ -62,7 +62,14 @@
    "title": "[PRQ#89430] Deletion Request for ollama-aie2",
    "link": "https://lists.archlinux.org/archives/list/aur-requests@lists.archlinux.org/message/3OIPTNEDQB22I4S7D2NBA3M2N7YMLNEF/",
    "date": "2026-11-17"
+  },
+  {
+   "package": "deepseek-free-api-git",
+   "list": "aur-requests",
+   "title": "[PRQ#90518] Deletion Request for deepseek-free-api-git",
+   "link": "https://lists.archlinux.org/archives/list/aur-requests@lists.archlinux.org/message/LHU7UHU3FKOEPFEHVYIF5JP4FX6ZZMJX/",
+   "date": "2026-12-06"
   }
  ],
- "checked": "2026-11-17T20:47:46Z"
+ "checked": "2026-12-06T20:21:30Z"
 }

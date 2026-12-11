@@ -1,3 +1,24 @@
 {
-  "candidates": []
+  "candidates": [
+    {
+      "name": "foundry-cli-bin",
+      "version": "0.2.31-1",
+      "maintainer": "shpitdev",
+      "url": "https://aur.archlinux.org/packages/foundry-cli-bin",
+      "found": "2026-12-11",
+      "reasons": [
+        "[SHELL-RC-WRITE] foundry-cli-bin.install:6: printf '\\nsource <(foundry-cli completion --code zsh)\\n' >> ~/.zshrc"
+      ]
+    },
+    {
+      "name": "mavernix",
+      "version": "0.7.1-1",
+      "maintainer": "pruefsumme",
+      "url": "https://aur.archlinux.org/packages/mavernix",
+      "found": "2026-12-11",
+      "reasons": [
+        "[AUTOSTART] PKGBUILD:35: 'dex: starting the programs in ~/.config/autostart'"
+      ]
+    }
+  ]
 }

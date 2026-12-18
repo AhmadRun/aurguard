@@ -69,7 +69,14 @@
    "title": "[PRQ#90518] Deletion Request for deepseek-free-api-git",
    "link": "https://lists.archlinux.org/archives/list/aur-requests@lists.archlinux.org/message/LHU7UHU3FKOEPFEHVYIF5JP4FX6ZZMJX/",
    "date": "2026-12-06"
+  },
+  {
+   "package": "eblanbrowser-r",
+   "list": "aur-requests",
+   "title": "[PRQ#90884] Deletion Request for eblanbrowser-r",
+   "link": "https://lists.archlinux.org/archives/list/aur-requests@lists.archlinux.org/message/TRGBIZ5UYSV6GZOMZ7L63B4ICJ42VDJQ/",
+   "date": "2026-12-18"
   }
  ],
- "checked": "2026-12-06T20:21:30Z"
+ "checked": "2026-12-18T21:52:08Z"
 }

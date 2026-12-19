@@ -1,3 +1,44 @@
 {
-  "candidates": []
+  "candidates": [
+    {
+      "name": "foundry-cli-bin",
+      "version": "0.3.0-1",
+      "maintainer": "shpitdev",
+      "url": "https://aur.archlinux.org/packages/foundry-cli-bin",
+      "found": "2026-12-19",
+      "reasons": [
+        "[SHELL-RC-WRITE] foundry-cli-bin.install:6: printf '\\nsource <(foundry-cli completion --code zsh)\\n' >> ~/.zshrc"
+      ]
+    },
+    {
+      "name": "miniconda3",
+      "version": "26.10.0.0-1",
+      "maintainer": "carlosal1015",
+      "url": "https://aur.archlinux.org/packages/miniconda3",
+      "found": "2026-12-19",
+      "reasons": [
+        "[SHELL-RC-WRITE] miniconda3.install:5: $ echo \"[ -f /opt/miniconda3/etc/profile.d/conda.sh ] && source /opt/miniconda3/etc/profile.d/conda.sh\" >> ~/.bashrc"
+      ]
+    },
+    {
+      "name": "superhuman",
+      "version": "1045.0.13-1",
+      "maintainer": "joeyeamigh",
+      "url": "https://aur.archlinux.org/packages/superhuman",
+      "found": "2026-12-19",
+      "reasons": [
+        "[AUTOSTART] superhuman.install:11: cp /etc/xdg/autostart/superhuman.desktop ~/.config/autostart/"
+      ]
+    },
+    {
+      "name": "winpodx",
+      "version": "0.13.0-1",
+      "maintainer": "kernalix7",
+      "url": "https://aur.archlinux.org/packages/winpodx",
+      "found": "2026-12-19",
+      "reasons": [
+        "[PIPE-TO-SHELL] winpodx.install:53: curl -fsSL https://raw.githubusercontent.com/kernalix7/winpodx/main/uninstall.sh | bash -s -- --purge"
+      ]
+    }
+  ]
 }
